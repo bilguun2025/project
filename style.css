@@ -1,0 +1,184 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body {
+    font-family: Arial, "Malgun Gothic", sans-serif;
+    background-color: #101010;
+    color: white;
+}
+header {
+    background-color: #080808;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    top: 0;
+    border-bottom: 1px solid #292929;
+}
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+}
+footer span {
+    color: #e63939;
+}
+nav {
+    display: flex;
+    gap: 25px;
+}
+nav a {
+    color: #cccccc;
+    text-decoration: none;
+    font-size: 14px;
+}
+nav a:hover {
+    color: #ff4040;
+}
+.hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+}
+.hero-content {
+    max-width: 650px;
+}
+.small-title,
+.red-title {
+    color: #ff4141;
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+.hero p {
+    color: #cccccc;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+.main-button {
+    display: inline-block;
+    padding: 15px 25px;
+    background: #e63939;
+    border: none;
+    color: white;
+    font-weight: bold;
+}
+.section {
+    padding: 90px 10%;
+    text-align: center;
+}
+.section h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+.description {
+    color: #999999;
+    margin-bottom: 40px;
+}
+.dark-section {
+    background: #181818;
+}
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+.card {
+    background: #202020;
+    text-align: left;
+    border: 1px solid #333333;
+}
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+.card-content {
+    padding: 25px;
+}
+.card-content h3 {
+    margin-bottom: 12px;
+}
+.card-content p {
+    color: #aaaaaa;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+.game-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 40px;
+}
+.game-box {
+    background: #252525;
+    padding: 35px;
+    text-align: left;
+}
+.game-box h3 {
+    margin-bottom: 15px;
+}
+.game-box p {
+    color: #aaaaaa;
+    line-height: 1.7;
+}
+.weapon-card {
+    overflow: hidden;
+    text-align: center;
+}
+.weapon-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    padding: 15px;
+    background: #151515;
+}
+.weapon-card h3 {
+    margin-top: 20px;
+}
+.weapon-card p {
+    color: #aaaaaa;
+    margin-bottom: 20px;
+}
+
+.guide-list {
+    max-width: 600px;
+    margin: 35px auto;
+    text-align: left;
+}
+.guide-list div {
+    background: #252525;
+    padding: 20px;
+    margin-bottom: 12px;
+}
+.guide-list div:hover {
+    background: #333333;
+    padding-left: 30px;
+}
+footer {
+    background: #080808;
+    padding: 50px 20px;
+    text-align: center;
+    color: #888888;
+    line-height: 2;
+}
+footer h2 {
+    color: white;
+    margin-bottom: 15px;
+}
+.notice {
+    font-size: 12px;
+    margin-top: 10px;
+}
